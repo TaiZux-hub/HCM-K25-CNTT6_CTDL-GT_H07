@@ -4,8 +4,8 @@
 - **Họ tên: Vu Huu Tai**
 - **Lớp: CNTT6**
 - **Link repository:**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini): Chat GPT, CLaude**
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini): Chat GPT **
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng: https://chatgpt.com/share/6b21fec0-d040-83ec-963c-e4b8832530cb**
 
 ## 4.6. Cặp đôi rời hàng chờ
 
